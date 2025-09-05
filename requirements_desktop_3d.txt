@@ -1,0 +1,23 @@
+# Requirements for Desktop 3D Objects
+
+# Method 1: PyQt5 (Recommended - easiest)
+PyQt5>=5.15.0
+PyOpenGL>=3.1.0
+numpy>=1.21.0
+
+# Method 2: GLFW (More control, harder to set up)
+glfw>=2.5.0
+PyOpenGL>=3.1.0
+numpy>=1.21.0
+
+# Method 3: Pygame (Good for games)
+pygame>=2.1.0
+PyOpenGL>=3.1.0
+
+# Alternative: Modern approach with moderngl
+moderngl>=5.6.0
+moderngl-window>=2.4.0
+
+# For advanced desktop integration
+pywin32>=227
+psutil>=5.8.0

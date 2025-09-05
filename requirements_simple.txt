@@ -1,0 +1,4 @@
+# Simple requirements for desktop 3D objects
+PyQt5>=5.15.0
+PyOpenGL>=3.1.0
+PyOpenGL-accelerate>=3.1.0

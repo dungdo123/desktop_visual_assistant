@@ -1,0 +1,5 @@
+# Requirements for Virtual Assistant with Ollama Integration
+PyQt5>=5.15.0
+PyOpenGL>=3.1.0
+PyOpenGL-accelerate>=3.1.0
+requests>=2.25.0
